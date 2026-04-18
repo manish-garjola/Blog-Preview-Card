@@ -1,0 +1,88 @@
+.attribution { font-size: 0.6875rem; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+
+*{
+    font-family: 'Figtree' ; 
+}
+
+
+body{
+    background-color: hsl(47, 88%, 63%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.container{
+    width: 22rem;
+    background-color: white;
+    box-shadow: 0.7rem 0.7rem  black;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.image{
+    height: 14rem;
+    width: 20rem;
+    margin-top: 0rem;
+    margin-bottom: 0;
+}
+
+.learning{
+    align-self: flex-start;
+    margin-left: 1rem;
+    background-color: hsl(47, 88%, 63%);
+    font-weight: 800;
+}
+
+.txt{
+    align-self: flex-start;
+    margin-left: 1rem;
+    font-size: 0.8rem;
+    font-weight: 300;
+}
+
+.txt1{
+    align-self: flex-start;
+    margin-left: 1rem;
+    font-weight: 800;
+    color: hsl(0, 0%, 7%);
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.txt3{
+    align-self: flex-start;
+    margin-left: 1rem;
+    font-weight: 200;
+    color: hsl(0, 0%, 50%);
+    margin-top: 1rem;
+    font-size: 16px;
+    text-align: left;
+}
+
+.author{
+    display: flex;
+    align-self: flex-start;
+    gap: 0.7rem;
+    margin-bottom: 0.5rem;
+}
+
+.photo{
+    align-self: flex-start;
+    margin-left: 1rem;
+    height: 3rem;
+    width: 3rem;
+    margin-top: 0.8rem;
+}
+
+.photoName{
+    margin-top: 1.5rem;
+    font-weight: 800;
+    font-size: 0.9rem;
+}
